@@ -1,0 +1,41 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+# Poetry often creates .venv in the root
+.venv/
+venv/
+env/
+
+# --- Environment Variables (CRITICAL) ---
+# Never commit credentials or secrets
+.env
+.env.local
+
+# --- IDEs / Editors ---
+# PyCharm
+.idea/
+*.iml
+
+# VS Code (just in case)
+.vscode/
+
+# --- Testing & Quality ---
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# --- Distribution / Builds ---
+dist/
+build/
+*.egg-info/
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
